@@ -33,6 +33,9 @@
     "thirdweb": {
       "cross-spawn": "7.1.1",
       "toml": "5.0.1"
+    },
+    "query-string": {
+      "decode-uri-component": "npm:@marmelab/decode-uri-component@0.2.3"
     }
   }
 }
