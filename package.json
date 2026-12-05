@@ -31,7 +31,8 @@
   "overrides": {
     "ws@^8.0.0": "8.23.1",
     "thirdweb": {
-      "cross-spawn": "7.1.1"
+      "cross-spawn": "7.1.1",
+      "toml": "5.0.1"
     }
   }
 }
